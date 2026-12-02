@@ -51,7 +51,7 @@ L'article 22.2 de la LSSI en regula l'ús, combinat amb el RGPD quan les cookies
 
 El bàner de cookies ha d'oferir, ja a la primera capa, un botó per **rebutjar** tan visible com el d'acceptar, i l'usuari ha de poder retirar el consentiment en qualsevol moment. Continuar navegant o desplaçar-se per la pàgina **no** és un consentiment vàlid, i les cookies que no estan exemptes no es poden instal·lar abans que l'usuari les accepti.
 
-> 📌 **Cas real:** l'AEPD va multar Vueling amb 30.000 € (2019) perquè la seva web no permetia rebutjar ni configurar les cookies i entenia que l'usuari les acceptava si continuava navegant. Freshly Cosmetics va ser multada amb 4.000 € (2023) per mostrar tots els grups de cookies premarcats com a acceptats.
+> 📌 **Cas real:** l'AEPD va multar Vueling amb 30.000 € (2019) perquè la seva web no permetia rebutjar ni configurar les cookies i entenia que l'usuari les acceptava si continuava navegant. Iberia també va ser multada amb 30.000 € (2020) perquè el bàner no permetia rebutjar les cookies sense haver-les de configurar (l'Audiencia Nacional va confirmar la sanció el 2024). Freshly Cosmetics va ser multada amb 4.000 € (2023) per mostrar tots els grups de cookies premarcats com a acceptats.
 
 **Murs de cookies:** la Guia de l'AEPD (2023) admet que, si l'usuari rebutja les cookies, la web li ofereixi una altra manera d'accedir al contingut que no sigui gratuïta, com una subscripció de pagament (el model «paga o accepta»). En canvi, no es pot bloquejar l'accés a qui no accepti les cookies sense oferir-li cap alternativa equivalent.
 
