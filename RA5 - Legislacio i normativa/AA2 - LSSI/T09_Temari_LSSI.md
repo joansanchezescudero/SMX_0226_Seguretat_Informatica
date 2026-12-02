@@ -6,7 +6,7 @@
 
 La **LSSI** (Llei 34/2002, de Serveis de la Societat de la Informació i de Comerç Electrònic) defineix el marc legal per als serveis de la societat de la informació i els contractes celebrats mitjançant mitjans electrònics: comerç electrònic, contractació en línia, informació i publicitat, i serveis d'intermediació.
 
-> ⚠️ A l'àmbit tecnològic conviuen tres normatives que sovint s'apliquen conjuntament a un mateix projecte: **LOPD-GDD** (dades personals), **LSSI** (serveis d'Internet) i **LPI** (propietat intel·lectual, vegeu l'[AA3](<../AA3 - Propietat intellectual i llicencies/T10_Temari_Propietat_intellectual.md>)).
+> ⚠️ A l'àmbit tecnològic conviuen tres normatives que sovint s'apliquen conjuntament a un mateix projecte: **LOPD-GDD** (dades personals), **LSSI** (serveis d'Internet) i **LPI** (propietat intel·lectual, vegeu l'[AA3](<../AA3 - Normes de seguretat i llicencies/T10_Temari_Normes_seguretat.md>)).
 
 ## 2. Àmbit d'aplicació
 

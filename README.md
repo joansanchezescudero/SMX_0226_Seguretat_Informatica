@@ -42,7 +42,7 @@ Les hores de cada RA s'han calibrat per aproximar-se al màxim a la distribució
 - **RA5 · Legislació i normativa** (20h)
   - [AA1 · Protecció de dades (RGPD/LOPD-GDD)](<RA5 - Legislacio i normativa/AA1 - Proteccio de dades/T08_Temari_Proteccio_dades.md>)
   - [AA2 · LSSI (comerç electrònic i serveis d'Internet)](<RA5 - Legislacio i normativa/AA2 - LSSI/T09_Temari_LSSI.md>)
-  - [AA3 · Propietat intel·lectual i llicències (LPI)](<RA5 - Legislacio i normativa/AA3 - Propietat intellectual i llicencies/T10_Temari_Propietat_intellectual.md>)
+  - [AA3 · Normes de seguretat, correu electrònic i llicències](<RA5 - Legislacio i normativa/AA3 - Normes de seguretat i llicencies/T10_Temari_Normes_seguretat.md>)
 
 **Curs complet: RA1-RA5 (132h totals).**
 
@@ -56,9 +56,9 @@ Les pràctiques de RA3-AA2/AA3/AA4 (A3.2, A3.3, A3.4) i RA4-AA2/AA3/AA4 (A4.2, A
 | RA2 | Emmagatzematge i còpies de seguretat | 26h | ~26h | Cap (coincideix) |
 | RA3 | Seguretat activa | 24h | 24h | Cap (coincideix exactament) |
 | RA4 | Seguretat en xarxa | 38h | ~32h | +1 AA ampliat en profunditat (pràctiques amb més abast) per cobrir el gap de 6h |
-| RA5 | Legislació i normativa | 20h | ~12h | +1 AA nou: "Propietat intel·lectual i llicències (LPI)", per cobrir el gap de 8h |
+| RA5 | Legislació i normativa | 20h | ~12h | +1 AA nou: "Normes de seguretat, correu electrònic i llicències" (criteri 5.6: ISO/IEC 27001, ENS, NIS2 i correu; amb un apartat breu de llicències de programari), per cobrir el gap de 8h |
 
 ## Llicència
 
 - **RA1** deriva del material de l'Institut Obert de Catalunya (IOC) i es publica sota la mateixa llicència: [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca).
-- **RA2-RA5** deriven del repositori [Materials de SMX-0226SI](https://github.com/SMX-0226SI/Materials) (Carlos Alonso Martínez, Escola Pia de Mataró) i es publiquen sota la mateixa llicència: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ca).
+- **RA2-RA5** deriven del repositori [Materials de SMX-0226SI](https://github.com/SMX-0226SI/Materials) (Carlos Alonso Martínez, Escola Pia de Mataró) i es publiquen sota la mateixa llicència: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ca). L'AA3 de RA5 (normes de seguretat, correu electrònic i llicències) és material propi i es publica amb la mateixa llicència.
