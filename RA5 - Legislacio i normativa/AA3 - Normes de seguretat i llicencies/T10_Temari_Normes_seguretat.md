@@ -121,6 +121,7 @@ Una altra norma que qualsevol tècnic ha de respectar és la **Llei de propietat
 | **Propietari** | Només dona dret d'ús; el codi font no és accessible. | Windows, Microsoft Office |
 | **Lliure / codi obert** | Garanteix les 4 llibertats: executar-lo, estudiar-lo, redistribuir-lo i millorar-lo (cal el codi font). "Free" vol dir llibertat, no gratuïtat. | Linux, LibreOffice, Firefox |
 | **Gratuït (freeware)** | Es pot fer servir sense pagar, però no és lliure. | WhatsApp Desktop, Adobe Acrobat Reader |
+| **De prova (shareware)** | Es pot provar gratis durant un temps o amb funcions limitades; per fer-lo servir del tot cal pagar la llicència. | WinRAR, versions de prova de programari comercial |
 
 - **GPL** (*copyleft*): les obres derivades s'han de distribuir amb la mateixa llicència i amb el codi font. **MIT / BSD / Apache**: permissives, permeten fins i tot crear programari propietari a partir del codi.
 - **Creative Commons:** per a textos, imatges o materials educatius. Combinen les condicions BY (atribució), NC (no comercial), ND (sense obres derivades) i SA (compartir igual). Aquests apunts es distribueixen amb llicència **CC BY-SA**.
@@ -133,7 +134,7 @@ Una altra norma que qualsevol tècnic ha de respectar és la **Llei de propietat
 - La **ISO/IEC 27001** fixa els requisits d'un SGSI i és certificable; la **ISO/IEC 27002** n'explica els controls.
 - L'**ENS** (RD 311/2022) és obligatori per al sector públic i els seus proveïdors; la **NIS2** obliga les entitats essencials i importants a gestionar riscos i a notificar incidents en 24 h / 72 h / 1 mes.
 - El correu es protegeix amb **SPF, DKIM, DMARC, TLS i S/MIME o OpenPGP**, i amb bones pràctiques com la **CCO** i una **política d'ús**.
-- El programari està protegit per la **LPI**: cal tenir-ne la llicència i distingir entre programari propietari, lliure i gratuït.
+- El programari està protegit per la **LPI**: cal tenir-ne la llicència i distingir entre programari propietari, lliure, gratuït (freeware) i de prova (shareware).
 
 ## Per saber-ne més
 

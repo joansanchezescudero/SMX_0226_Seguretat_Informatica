@@ -8,6 +8,8 @@ El dret a la privacitat es considera un dret fonamental. La Constitució Espanyo
 
 La primera llei espanyola que va desenvolupar aquest dret va ser la LORTAD (Llei Orgànica 5/1992), substituïda el 1999 per la Llei Orgànica de Protecció de Dades (LOPD, Llei Orgànica 15/1999). Aquesta, al seu torn, va ser substituïda el 2018 per la Llei Orgànica de Protecció de Dades i de Garantia de Drets Digitals (LOPD-GDD, Llei Orgànica 3/2018), vigent actualment, que adapta a l'ordenament espanyol el Reglament General de Protecció de Dades (RGPD) de la Unió Europea.
 
+A més, la **Llei Orgànica 7/2021** regula el tractament de dades personals que fan les policies i els jutjats per prevenir, investigar i perseguir delictes, un àmbit que queda fora del RGPD.
+
 ## 2. RGPD i LOPD-GDD: motivació
 
 El RGPD és un reglament de la Unió Europea: s'aplica directament a tots els estats membres, sense necessitat de transposar-lo. La LOPD-GDD l'adapta a l'ordenament espanyol: concreta els aspectes que el RGPD deixa en mans de cada estat (per exemple, l'edat mínima perquè un menor doni el consentiment) i hi afegeix els drets digitals. Objectius principals:
@@ -17,6 +19,8 @@ El RGPD és un reglament de la Unió Europea: s'aplica directament a tots els es
 - Aconseguir una regulació més uniforme a tota Europa.
 - Garantir la lliure circulació de dades entre estats membres.
 - Reforçar la seguretat jurídica i la confiança que permeti desenvolupar l'economia digital.
+
+Els **drets digitals** de la LOPD-GDD inclouen, per exemple, el **dret a la desconnexió digital** dels treballadors fora de l'horari laboral, la intimitat davant l'ús de dispositius digitals, de la videovigilància i de la geolocalització a la feina, i la protecció de les dades dels menors i de l'alumnat als centres educatius.
 
 > ⚠️ El RGPD va entrar en vigor el 25 de maig de 2016, però no es va començar a aplicar fins al 25 de maig de 2018, després de 2 anys d'adaptació. La LOPD-GDD espanyola va entrar en vigor el 7 de desembre de 2018.
 
@@ -115,13 +119,24 @@ No n'hi ha prou amb complir la llei: cal poder **demostrar-ho**.
 - Mesures tècniques i organitzatives: control d'accés, contrasenyes, xifratge, destrucció segura, mínim privilegi.
 - Protecció de dades des del disseny i per defecte.
 - Notificació de violacions en 72h.
-- Avaluació d'impacte (AIPD) en tractaments d'alt risc.
+- Avaluació d'impacte sobre la protecció de dades (AIPD) quan el tractament comporti un alt risc: per exemple, sistemes biomètrics (empremta digital, reconeixement facial), videovigilància o monitoratge de persones a gran escala, elaboració de perfils i decisions automatitzades, o sistemes d'intel·ligència artificial que tracten dades personals.
 
 > 📌 **Cas real:** el 2021, l'AEPD va multar Vodafone amb 3,94 milions d'euros perquè uns estafadors, fent-se passar per clients, n'havien obtingut duplicats de la targeta SIM (*SIM swapping*) sense que l'operadora en comprovés prou la identitat.
 
 ## 11. Transferències internacionals
 
 Només es poden transferir dades fora de la UE a països amb protecció adequada (EEE, Suïssa, Andorra, Regne Unit, Canadà...), amb garanties contractuals adequades, o amb alguna excepció legal. El cas dels EUA: el "Privacy Shield" va ser invalidat pel Tribunal de Justícia de la UE el 2020 (sentència Schrems II). El juliol de 2023, la Comissió Europea va aprovar un nou marc, el "Data Privacy Framework", que el Tribunal General de la UE va avalar el setembre de 2025 (la sentència s'ha recorregut davant el Tribunal de Justícia).
+
+## 12. El paper del tècnic de sistemes
+
+Els tècnics de sistemes tenen un paper clau en el compliment de la normativa: moltes de les mesures que exigeix la llei són tasques tècniques que ja heu treballat en aquest mòdul.
+
+- **Controlar els accessos:** usuaris i permisos amb el principi del mínim privilegi (RA1).
+- **Xifrar i autenticar:** protegir les dades en trànsit i en repòs i fer servir una autenticació robusta (RA3).
+- **Fer còpies de seguretat** i garantir que les dades es poden recuperar (RA2).
+- **Detectar i registrar els incidents:** sense registres ni monitoratge, una bretxa no es pot notificar en 72 hores (RA4).
+- **Destruir de manera segura** els suports que es donen de baixa (RA2).
+- **Col·laborar en les auditories** i documentar les mesures aplicades, perquè l'empresa pugui demostrar que compleix (responsabilitat proactiva).
 
 ## Resum de l'apartat
 
@@ -131,6 +146,7 @@ Només es poden transferir dades fora de la UE a països amb protecció adequada
 - Els drets ARCO s'han ampliat amb portabilitat, oblit, limitació i no-decisions automatitzades.
 - Les violacions de seguretat s'han de notificar en 72 hores.
 - La responsabilitat activa exigeix demostrar el compliment amb mesures tècniques i organitzatives concretes.
+- El tècnic de sistemes aplica bona part de les mesures tècniques: control d'accés, xifratge, còpies, registre d'incidents i destrucció segura.
 
 ## Per saber-ne més
 
