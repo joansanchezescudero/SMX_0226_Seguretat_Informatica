@@ -2,6 +2,10 @@
 
 *La llei que regula webs, cookies, publicitat i contractació en línia.*
 
+![LSSI](media/lssi_logo.png)
+
+*LSSI: Llei de serveis de la societat de la informació i de comerç electrònic.*
+
 ## 1. Introducció
 
 La **LSSI** (Llei 34/2002, de Serveis de la Societat de la Informació i de Comerç Electrònic) defineix el marc legal per als serveis de la societat de la informació i els contractes celebrats mitjançant mitjans electrònics: comerç electrònic, contractació en línia, informació i publicitat, i serveis d'intermediació.
@@ -54,6 +58,10 @@ El bàner de cookies ha d'oferir, ja a la primera capa, un botó per **rebutjar*
 > 📌 **Cas real:** l'AEPD va multar Vueling amb 30.000 € (2019) perquè la seva web no permetia rebutjar ni configurar les cookies i entenia que l'usuari les acceptava si continuava navegant. Iberia també va ser multada amb 30.000 € (2020) perquè el bàner no permetia rebutjar les cookies sense haver-les de configurar (l'Audiencia Nacional va confirmar la sanció el 2024). Freshly Cosmetics va ser multada amb 4.000 € (2023) per mostrar tots els grups de cookies premarcats com a acceptats.
 
 **Murs de cookies:** la Guia de l'AEPD (2023) admet que, si l'usuari rebutja les cookies, la web li ofereixi una altra manera d'accedir al contingut que no sigui gratuïta, com una subscripció de pagament (el model «paga o accepta»). En canvi, no es pot bloquejar l'accés a qui no accepti les cookies sense oferir-li cap alternativa equivalent.
+
+![Model paga o accepta](media/cookie_paywall_20minutos.png)
+
+*Exemple real del model «paga o accepta»: rebutjar les cookies costa 0,50 € per 24 hores.*
 
 ## 5. Publicitat electrònica
 

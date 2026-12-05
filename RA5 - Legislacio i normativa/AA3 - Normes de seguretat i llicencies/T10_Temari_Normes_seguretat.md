@@ -32,6 +32,10 @@ Un SGSI no és un projecte que s'acaba, sinó un procés de **millora contínua*
 | **Verificar** (*Check*) | Revisar i auditar si els controls funcionen (indicadors, auditories internes). |
 | **Actuar** (*Act*) | Corregir el que no funciona i tornar a començar el cicle. |
 
+![Cicle PDCA](media/cicle_pdca.png)
+
+*El cicle PDCA: el SGSI és un procés de millora contínua.*
+
 ## 3. La família de normes ISO/IEC 27000
 
 Les normes de la sèrie **ISO/IEC 27000**, publicades per l'ISO i la IEC (a Espanya, adoptades per l'UNE), són la referència internacional en seguretat de la informació:
@@ -90,6 +94,10 @@ El protocol **SMTP** és dels anys vuitanta i no comprova qui envia un missatge:
 | **DMARC** | Registre DNS (a `_dmarc.domini`, comença per `v=DMARC1`) que diu què ha de fer el receptor si un correu no supera SPF ni DKIM (`p=none`, `p=quarantine` o `p=reject`) i on cal enviar-ne els informes. |
 | **TLS (STARTTLS)** | Xifra la connexió entre servidors i entre el client i el servidor (protegeix el missatge mentre viatja). |
 | **S/MIME i OpenPGP** | Xifratge i signatura **d'extrem a extrem**: només el destinatari pot llegir el missatge, i pot verificar qui l'ha enviat (RA3 i RA4). |
+
+![Comprovació SPF, DKIM i DMARC](media/comprovacio_spf_dkim_dmarc.png)
+
+*Com comprova un servidor que un correu és legítim: SPF, DKIM i DMARC.*
 
 > 💡 Des del 2024, Google i Yahoo exigeixen SPF, DKIM i DMARC als remitents que envien grans volums de correu: sense aquests registres, els seus missatges poden acabar a la carpeta de correu brossa o ser rebutjats.
 

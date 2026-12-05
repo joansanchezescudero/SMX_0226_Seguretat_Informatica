@@ -2,6 +2,10 @@
 
 *RGPD i LOPD-GDD: el dret a la privacitat a l'era digital.*
 
+![RGPD](media/rgpd_portada.png)
+
+*El RGPD, la norma europea de protecció de dades.*
+
 ## 1. El dret a la privacitat
 
 El dret a la privacitat es considera un dret fonamental. La Constitució Espanyola de 1978, a l'article 18.4, estableix que "la llei limitarà l'ús de la informàtica per garantir l'honor i la intimitat personal i familiar dels ciutadans i el ple exercici dels seus drets".
@@ -82,6 +86,14 @@ El RGPD estableix 16 anys com a edat mínima, però permet als estats rebaixar-l
 
 S'utilitza el mnemotècnic **ARCO** (Accés, Rectificació, Cancel·lació, Oposició) per als drets clàssics de la LOPD de 1999. El RGPD anomena «supressió» l'antiga cancel·lació i n'amplia el ventall: Limitació, Oblit, Portabilitat i No ser objecte de decisions automatitzades. Exercir aquests drets és gratuït, i el responsable ha de respondre en el termini d'**1 mes**, prorrogable 2 mesos més si la sol·licitud és complexa.
 
+![Drets de les persones](media/drets_cercle.png)
+
+*Els drets de les persones sobre les seves dades.*
+
+![De l'ARCO als nous drets](media/drets_arco.png)
+
+*De l'ARCO de la LOPD de 1999 als drets del RGPD (en vermell, els nous).*
+
 | Dret | En què consisteix |
 |---|---|
 | **Informació** | Conèixer la base jurídica, dades del DPD, si hi ha transferències a tercers, quant de temps es guarden les dades... |
@@ -109,6 +121,12 @@ Tot incident que afecti dades personals (destrucció, pèrdua, alteració o acc�
 ## 9. Autoritats de Protecció de Dades
 
 Qualsevol ciutadà de la UE té dret a presentar reclamacions, dret a la tutela judicial efectiva i dret a indemnització. Les autoritats informen, controlen el compliment i sancionen (des d'advertiments fins a multes o prohibició del tractament). A Espanya: l'**AEPD** (Agència Espanyola de Protecció de Dades, estatal) i, a Catalunya, l'**APDCAT** (Autoritat Catalana de Protecció de Dades), per a les administracions públiques catalanes.
+
+> 📌 **Cas real:** el 2022, l'AEPD va multar Google amb 10 milions d'euros per cedir a tercers (el projecte Lumen) les dades de qui demanava retirar continguts i per posar traves al dret de supressió.
+
+![Sanció de l'AEPD a Google](media/sancio_google.png)
+
+*Titular de l'AEPD sobre la sanció a Google (2022).*
 
 ## 10. Mesures de responsabilitat activa (accountability)
 
